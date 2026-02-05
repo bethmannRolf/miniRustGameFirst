@@ -58,6 +58,7 @@ fn clamp_to_screen(&mut self) {
 }
 
 
+// inserting collisions with enemies and declaring enemies in extra struct 
 
 
 
